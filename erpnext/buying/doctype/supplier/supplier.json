@@ -485,7 +485,7 @@
    "link_fieldname": "party"
   }
  ],
- "modified": "2024-05-08 18:02:57.342931",
+ "modified": "2026-09-09 14:19:01.135174",
  "modified_by": "Administrator",
  "module": "Buying",
  "name": "Supplier",
@@ -544,7 +544,8 @@
   }
  ],
  "quick_entry": 1,
- "search_fields": "supplier_group",
+ "row_format": "Dynamic",
+ "search_fields": "supplier_name, email_id",
  "show_name_in_global_search": 1,
  "sort_field": "modified",
  "sort_order": "ASC",
